@@ -1,6 +1,6 @@
-# Switch Debouncer in SystemVerilog
+# Switch Debouncer
 
-[Open the interactive lab](https://thinh-2149.github.io/systemverilog-switch-debouncer/)
+[Open the interactive lab](https://thinh-2149.github.io/switch-debouncer/)
 
 The input raw_sample is a synchronous sample. Synchronize a physical button separately. Keep threshold stable within a run or reset before switching thresholds. Reset is synchronous active high. filtered updates after 2–8 consecutive differing samples.
 
@@ -44,4 +44,4 @@ yosys -p 'read_verilog -sv rtl.sv; synth -top circuit; check -assert; stat'
 node build.cjs
 ```
 
-Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/systemverilog-switch-debouncer/actions/runs/46259007254).
+Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/switch-debouncer/actions/runs/46259007254).
